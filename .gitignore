@@ -1,0 +1,20 @@
+# Python cache
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment and credentials
+.env
+.env.*
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.log
+~$*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini

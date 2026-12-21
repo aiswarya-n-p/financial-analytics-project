@@ -1,0 +1,61 @@
+customer_id,customer_name,city,customer_type,credit_limit,customer_status
+CUST001,Bluewave Technologies 01,Chennai,Small Business,100000,Active
+CUST002,Greenfield Trading 02,Hyderabad,Enterprise,150000,Active
+CUST003,Summit Services 03,Kochi,Corporate,250000,Active
+CUST004,Everest Industries 04,Pune,Small Business,500000,Active
+CUST005,Silverline Consulting 05,Mumbai,Enterprise,50000,Active
+CUST006,Brightpath Solutions 06,Coimbatore,Corporate,100000,Active
+CUST007,Oakridge Technologies 07,Thrissur,Small Business,150000,Active
+CUST008,Pioneer Trading 08,Bengaluru,Enterprise,250000,Active
+CUST009,Crestview Services 09,Chennai,Corporate,500000,Active
+CUST010,Northstar Industries 10,Hyderabad,Small Business,50000,Active
+CUST011,Bluewave Consulting 11,Kochi,Enterprise,100000,Active
+CUST012,Greenfield Solutions 12,Pune,Corporate,150000,Active
+CUST013,Summit Technologies 13,Mumbai,Small Business,250000,Inactive
+CUST014,Everest Trading 14,Coimbatore,Enterprise,500000,Active
+CUST015,Silverline Services 15,Thrissur,Corporate,50000,Active
+CUST016,Brightpath Industries 16,Bengaluru,Small Business,100000,Active
+CUST017,Oakridge Consulting 17,Chennai,Enterprise,150000,Active
+CUST018,Pioneer Solutions 18,Hyderabad,Corporate,250000,Active
+CUST019,Crestview Technologies 19,Kochi,Small Business,500000,Active
+CUST020,Northstar Trading 20,Pune,Enterprise,50000,Active
+CUST021,Bluewave Services 21,Mumbai,Corporate,100000,Active
+CUST022,Greenfield Industries 22,Coimbatore,Small Business,150000,Active
+CUST023,Summit Consulting 23,Thrissur,Enterprise,250000,Active
+CUST024,Everest Solutions 24,Bengaluru,Corporate,500000,Active
+CUST025,Silverline Technologies 25,Chennai,Small Business,50000,Active
+CUST026,Brightpath Trading 26,Hyderabad,Enterprise,100000,Inactive
+CUST027,Oakridge Services 27,Kochi,Corporate,150000,Active
+CUST028,Pioneer Industries 28,Pune,Small Business,250000,Active
+CUST029,Crestview Consulting 29,Mumbai,Enterprise,500000,Active
+CUST030,Northstar Solutions 30,Coimbatore,Corporate,50000,Active
+CUST031,Bluewave Technologies 31,Thrissur,Small Business,100000,Active
+CUST032,Greenfield Trading 32,Bengaluru,Enterprise,150000,Active
+CUST033,Summit Services 33,Chennai,Corporate,250000,Active
+CUST034,Everest Industries 34,Hyderabad,Small Business,500000,Active
+CUST035,Silverline Consulting 35,Kochi,Enterprise,50000,Active
+CUST036,Brightpath Solutions 36,Pune,Corporate,100000,Active
+CUST037,Oakridge Technologies 37,Mumbai,Small Business,150000,Active
+CUST038,Pioneer Trading 38,Coimbatore,Enterprise,250000,Active
+CUST039,Crestview Services 39,Thrissur,Corporate,500000,Inactive
+CUST040,Northstar Industries 40,Bengaluru,Small Business,50000,Active
+CUST041,Bluewave Consulting 41,Chennai,Enterprise,100000,Active
+CUST042,Greenfield Solutions 42,Hyderabad,Corporate,150000,Active
+CUST043,Summit Technologies 43,Kochi,Small Business,250000,Active
+CUST044,Everest Trading 44,Pune,Enterprise,500000,Active
+CUST045,Silverline Services 45,Mumbai,Corporate,50000,Active
+CUST046,Brightpath Industries 46,Coimbatore,Small Business,100000,Active
+CUST047,Oakridge Consulting 47,Thrissur,Enterprise,150000,Active
+CUST048,Pioneer Solutions 48,Bengaluru,Corporate,250000,Active
+CUST049,Crestview Technologies 49,Chennai,Small Business,500000,Active
+CUST050,Northstar Trading 50,Hyderabad,Enterprise,50000,Active
+CUST051,Bluewave Services 51,Kochi,Corporate,100000,Active
+CUST052,Greenfield Industries 52,Pune,Small Business,150000,Inactive
+CUST053,Summit Consulting 53,Mumbai,Enterprise,250000,Active
+CUST054,Everest Solutions 54,Coimbatore,Corporate,500000,Active
+CUST055,Silverline Technologies 55,Thrissur,Small Business,50000,Active
+CUST056,Brightpath Trading 56,Bengaluru,Enterprise,100000,Active
+CUST057,Oakridge Services 57,Chennai,Corporate,150000,Active
+CUST058,Pioneer Industries 58,Hyderabad,Small Business,250000,Active
+CUST059,Crestview Consulting 59,Kochi,Enterprise,500000,Active
+CUST060,Northstar Solutions 60,Pune,Corporate,50000,Active

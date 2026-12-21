@@ -1,0 +1,41 @@
+vendor_id,vendor_name,city,vendor_category,payment_terms_days,vendor_status
+VEND001,Metro IT Services 01,Chennai,Technology,30,Active
+VEND002,Prime Logistics 02,Hyderabad,Logistics,45,Active
+VEND003,Vertex Utilities 03,Kochi,Utilities,15,Active
+VEND004,Reliable Marketing 04,Pune,Professional Services,30,Active
+VEND005,Unity Equipment 05,Mumbai,Operating Expense,45,Active
+VEND006,Global Facilities 06,Coimbatore,Technology,15,Active
+VEND007,Classic Office Supplies 07,Thrissur,Logistics,30,Active
+VEND008,Apex IT Services 08,Bengaluru,Utilities,45,Active
+VEND009,Metro Logistics 09,Chennai,Professional Services,15,Active
+VEND010,Prime Utilities 10,Hyderabad,Operating Expense,30,Active
+VEND011,Vertex Marketing 11,Kochi,Technology,45,Inactive
+VEND012,Reliable Equipment 12,Pune,Logistics,15,Active
+VEND013,Unity Facilities 13,Mumbai,Utilities,30,Active
+VEND014,Global Office Supplies 14,Coimbatore,Professional Services,45,Active
+VEND015,Classic IT Services 15,Thrissur,Operating Expense,15,Active
+VEND016,Apex Logistics 16,Bengaluru,Technology,30,Active
+VEND017,Metro Utilities 17,Chennai,Logistics,45,Active
+VEND018,Prime Marketing 18,Hyderabad,Utilities,15,Active
+VEND019,Vertex Equipment 19,Kochi,Professional Services,30,Active
+VEND020,Reliable Facilities 20,Pune,Operating Expense,45,Active
+VEND021,Unity Office Supplies 21,Mumbai,Technology,15,Active
+VEND022,Global IT Services 22,Coimbatore,Logistics,30,Inactive
+VEND023,Classic Logistics 23,Thrissur,Utilities,45,Active
+VEND024,Apex Utilities 24,Bengaluru,Professional Services,15,Active
+VEND025,Metro Marketing 25,Chennai,Operating Expense,30,Active
+VEND026,Prime Equipment 26,Hyderabad,Technology,45,Active
+VEND027,Vertex Facilities 27,Kochi,Logistics,15,Active
+VEND028,Reliable Office Supplies 28,Pune,Utilities,30,Active
+VEND029,Unity IT Services 29,Mumbai,Professional Services,45,Active
+VEND030,Global Logistics 30,Coimbatore,Operating Expense,15,Active
+VEND031,Classic Utilities 31,Thrissur,Technology,30,Active
+VEND032,Apex Marketing 32,Bengaluru,Logistics,45,Active
+VEND033,Metro Equipment 33,Chennai,Utilities,15,Inactive
+VEND034,Prime Facilities 34,Hyderabad,Professional Services,30,Active
+VEND035,Vertex Office Supplies 35,Kochi,Operating Expense,45,Active
+VEND036,Reliable IT Services 36,Pune,Technology,15,Active
+VEND037,Unity Logistics 37,Mumbai,Logistics,30,Active
+VEND038,Global Utilities 38,Coimbatore,Utilities,45,Active
+VEND039,Classic Marketing 39,Thrissur,Professional Services,15,Active
+VEND040,Apex Equipment 40,Bengaluru,Operating Expense,30,Active

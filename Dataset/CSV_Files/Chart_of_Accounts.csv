@@ -1,0 +1,17 @@
+account_id,account_name,account_type,account_category
+1000,Cash and Cash Equivalents,Asset,Current Asset
+1100,Accounts Receivable,Asset,Current Asset
+1200,Input Tax Recoverable,Asset,Current Asset
+1500,Computer Equipment,Asset,Non-current Asset
+2000,Accounts Payable,Liability,Current Liability
+2100,Output Tax Payable,Liability,Current Liability
+3000,Owner's Equity,Equity,Equity
+4000,Service Revenue,Revenue,Operating Revenue
+4100,Product Revenue,Revenue,Operating Revenue
+5000,Cost of Goods Sold,Expense,Direct Expense
+5100,Rent Expense,Expense,Operating Expense
+5200,Salaries Expense,Expense,Operating Expense
+5300,Software and IT Expense,Expense,Operating Expense
+5400,Marketing Expense,Expense,Operating Expense
+5500,Utilities Expense,Expense,Operating Expense
+5600,Professional Fees,Expense,Operating Expense
