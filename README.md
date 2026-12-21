@@ -130,3 +130,54 @@ Financial_Analytics_Project/
 ## Project Note
 
 This project uses simulated financial data for educational and portfolio demonstration purposes. It does not represent the financial records of an actual organisation.
+
+## Business Insights & Recommendations
+
+The financial analysis of the simulated 2025 dataset revealed the following findings:
+
+### 1. Profitability Analysis
+
+- The business generated approximately 3.95 million in revenue.
+- Total expenses were approximately 1.74 million.
+- Net profit was approximately 2.21 million.
+- Net profit margin stood at 56.03%.
+
+**Business implication:** The business demonstrates positive profitability in the analysed period.
+
+**Recommendation:** Monitor expense categories regularly and investigate significant cost increases to maintain profitability.
+
+### 2. Expense Analysis
+
+- Professional Fees emerged as the largest expense category in the expense distribution analysis.
+
+**Business implication:** Professional Fees represent an important cost area requiring management attention.
+
+**Recommendation:** Review professional service contracts, recurring costs and spending patterns to identify potential cost efficiencies without compromising service quality.
+
+### 3. Liquidity Analysis
+
+- Current Ratio: 2.83x
+- Quick Ratio: 2.63x
+- Working Capital: 2.18 million
+- Cash Balance: 1.83 million
+
+**Business implication:** Current assets exceed current liabilities, indicating a positive short-term liquidity position based on the recorded balances.
+
+**Recommendation:** Continue monitoring short-term obligations and maintain sufficient cash availability to meet upcoming payments.
+
+### 4. Receivables Analysis
+
+- Accounts Receivable: 1.30 million
+- Receivables as a percentage of Current Assets: 36.68%
+
+**Business implication:** A meaningful proportion of current assets is held in customer receivables rather than cash.
+
+**Recommendation:** Monitor outstanding invoices, payment due dates and customer-level receivable balances. Further receivables ageing analysis would help identify delayed collections.
+
+### Overall Conclusion
+
+The project demonstrates how transaction-level financial data can be transformed into structured financial reporting and interactive dashboards.
+
+By combining data preparation, SQL validation, financial calculations and Power BI visualisation, the solution provides management with a consolidated view of profitability, expenses, liquidity and financial position.
+
+*Note: All findings relate to simulated financial data for 2025. Liquidity ratios and balances alone do not establish collection efficiency or future cash-flow availability.*
