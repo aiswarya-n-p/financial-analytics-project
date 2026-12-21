@@ -54,6 +54,15 @@ The dataset includes:
 6. **Dashboard Development:** Build an interactive Power BI report using data modelling and DAX.
 
 ## Power BI Dashboard
+### Dashboard Previews
+
+#### Financial Performance & Profitability
+
+![Financial Performance](Screenshots/Financial_Performance.png)
+
+#### Financial Health & Liquidity
+
+![Financial Health](Screenshots/Financial_Health.png)
 
 ### Page 1 — Financial Performance & Profitability
 
